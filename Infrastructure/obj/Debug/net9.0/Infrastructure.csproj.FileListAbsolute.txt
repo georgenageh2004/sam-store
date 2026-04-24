@@ -1,0 +1,15 @@
+E:\Sam Store\Sam\Infrastructure\bin\Debug\net9.0\Infrastructure.deps.json
+E:\Sam Store\Sam\Infrastructure\bin\Debug\net9.0\Infrastructure.dll
+E:\Sam Store\Sam\Infrastructure\bin\Debug\net9.0\Infrastructure.pdb
+E:\Sam Store\Sam\Infrastructure\bin\Debug\net9.0\Core.dll
+E:\Sam Store\Sam\Infrastructure\bin\Debug\net9.0\Core.pdb
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.AssemblyReference.cache
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfoInputs.cache
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfo.cs
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.CoreCompileInputs.cache
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\Infrastr.15EFFBFE.Up2Date
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\Infrastructure.dll
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\refint\Infrastructure.dll
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\Infrastructure.pdb
+E:\Sam Store\Sam\Infrastructure\obj\Debug\net9.0\ref\Infrastructure.dll

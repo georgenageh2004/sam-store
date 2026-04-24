@@ -1,0 +1,11 @@
+E:\Sam Store\Sam\Core\bin\Debug\net9.0\Core.deps.json
+E:\Sam Store\Sam\Core\bin\Debug\net9.0\Core.dll
+E:\Sam Store\Sam\Core\bin\Debug\net9.0\Core.pdb
+E:\Sam Store\Sam\Core\obj\Debug\net9.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Sam Store\Sam\Core\obj\Debug\net9.0\Core.AssemblyInfoInputs.cache
+E:\Sam Store\Sam\Core\obj\Debug\net9.0\Core.AssemblyInfo.cs
+E:\Sam Store\Sam\Core\obj\Debug\net9.0\Core.csproj.CoreCompileInputs.cache
+E:\Sam Store\Sam\Core\obj\Debug\net9.0\Core.dll
+E:\Sam Store\Sam\Core\obj\Debug\net9.0\refint\Core.dll
+E:\Sam Store\Sam\Core\obj\Debug\net9.0\Core.pdb
+E:\Sam Store\Sam\Core\obj\Debug\net9.0\ref\Core.dll
